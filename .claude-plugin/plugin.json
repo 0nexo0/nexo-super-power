@@ -1,0 +1,9 @@
+{
+  "name": "redm-vorp",
+  "displayName": "RedM VORP/RSG Dev + Security",
+  "version": "2.0.0",
+  "description": "RedM (RDR2 roleplay) dev kit for VORP and RSG Core with built-in security: no-hallucination API verification, local reference cache, codebase map, NXSecurity server gate (rate limits, payload schemas, replay/double-submit protection, honeypots, Discord/MySQL audit logs), nexocheat hardening for existing resources (backup, rollback, bilingual Sinhala/English SECURITY.md), security + performance scanner wired into hooks, Tebex/escrow, changelog guard.",
+  "author": { "name": "RedM VORP Team + ClaudeVerse" },
+  "license": "MIT",
+  "keywords": ["redm", "rdr2", "vorp", "rsg", "rsgcore", "lua", "fivem", "cfx", "security", "anticheat", "performance", "tebex", "escrow"]
+}

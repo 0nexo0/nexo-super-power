@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "context7": {
+      "command": "npx",
+      "args": ["-y", "@upstash/context7-mcp@4.9.13"]
+    },
+    "tebex-creators-docs": {
+      "type": "http",
+      "url": "https://docs.tebex.io/creators/~gitbook/mcp"
+    },
+    "tebex-developers-docs": {
+      "type": "http",
+      "url": "https://docs.tebex.io/developers/~gitbook/mcp"
+    }
+  }
+}

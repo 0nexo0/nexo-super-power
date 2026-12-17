@@ -1,0 +1,11 @@
+{
+  "name": "redm-local",
+  "owner": { "name": "RedM VORP Team" },
+  "plugins": [
+    {
+      "name": "redm-vorp",
+      "source": "./",
+      "description": "RedM VORP/RSG dev kit with built-in security hardening and performance checks"
+    }
+  ]
+}
